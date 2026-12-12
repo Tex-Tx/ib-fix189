@@ -1,0 +1,16 @@
+[
+{
+  "modid": "fix189board",
+  "name": "Fix189Board",
+  "description": "Fix the 1.8.9 client not showing the map on the YanYuTing server.",
+  "version": "${version}",
+  "mcversion": "1.8.9",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["yyt"],
+  "credits": "",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]
